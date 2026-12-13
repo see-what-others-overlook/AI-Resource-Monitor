@@ -1,0 +1,30 @@
+test_api (test_monitor.APITests.test_api) ... ok
+test_auth (test_monitor.APITests.test_auth) ... ok
+test_history (test_monitor.APITests.test_history) ... ok
+test_host (test_monitor.APITests.test_host) ... ok
+test_readonly (test_monitor.APITests.test_readonly) ... ok
+test_ui (test_monitor.APITests.test_ui) ... ok
+test_cpu (test_monitor.TelemetryTests.test_cpu) ... ok
+test_demo_label (test_monitor.TelemetryTests.test_demo_label) ... ok
+test_invalid_macmon (test_monitor.TelemetryTests.test_invalid_macmon) ... ok
+test_macmon (test_monitor.TelemetryTests.test_macmon) ... ok
+test_memory (test_monitor.TelemetryTests.test_memory) ... ok
+test_memory_missing (test_monitor.TelemetryTests.test_memory_missing) ... ok
+test_policy_advisory (test_monitor.TelemetryTests.test_policy_advisory) ... ok
+test_policy_critical (test_monitor.TelemetryTests.test_policy_critical) ... ok
+test_policy_missing (test_monitor.TelemetryTests.test_policy_missing) ... ok
+test_policy_normal (test_monitor.TelemetryTests.test_policy_normal) ... ok
+test_policy_swap (test_monitor.TelemetryTests.test_policy_swap) ... ok
+test_policy_temp (test_monitor.TelemetryTests.test_policy_temp) ... ok
+test_pressure (test_monitor.TelemetryTests.test_pressure) ... ok
+test_process_privacy (test_monitor.TelemetryTests.test_process_privacy) ... ok
+test_swap_comma (test_monitor.TelemetryTests.test_swap_comma) ... ok
+test_swap_dot (test_monitor.TelemetryTests.test_swap_dot) ... ok
+test_swap_gib (test_monitor.TelemetryTests.test_swap_gib) ... ok
+test_swap_invalid (test_monitor.TelemetryTests.test_swap_invalid) ... ok
+test_swap_zero (test_monitor.TelemetryTests.test_swap_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 3.059s
+
+OK
